@@ -18,8 +18,11 @@
 
 <br/>
 
-<!-- SCREENSHOT PLACEHOLDER -->
-<!-- Replace this comment with: ![HackCrib AI Demo](assets/demo_screenshot.png) -->
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/590e0b1b-6549-490a-bb5a-cd8d0035cc3e"
+       alt="HackCrib AI Banner"
+       width="100%">
+</p>
 
 </div>
 
@@ -94,6 +97,12 @@ Before the plan is locked in, a **Human-in-the-Loop (HITL) approval step** gives
 
 HackCrib AI is structured as a **two-layer system**: a conversational root agent that collects context, and a multi-agent workflow that executes the planning pipeline.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d0d0d693-bec9-48b5-bac6-3811a54998e6"
+       alt="HackCrib AI Architecture"
+       width="95%">
+</p>
+
 ```
 ┌─────────────────────────────────────────────────────────────────────┐
 │  User  (ADK Playground / A2A Client / REST API)                     │
@@ -137,6 +146,12 @@ HackCrib AI is structured as a **two-layer system**: a conversational root agent
 ---
 
 ## 🔀 Multi-Agent Workflow
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b3a1d416-0ca9-44d7-9271-96fe9131ba39"
+       alt="HackCrib AI Workflow"
+       width="95%">
+</p>
 
 ```mermaid
 flowchart TD
